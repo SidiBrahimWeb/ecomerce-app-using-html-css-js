@@ -1,0 +1,123 @@
+header{
+    position: fixed;
+}
+body{
+    background-color: #fff;
+}
+/* #Product{
+    padding-top: 500px;
+} */
+.item_detail{
+    padding-top: 140px;
+}
+.item_detail .container{
+    width: 80%;
+    margin-left: auto;
+    margin-right: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.item_detail .container .img_iteme{
+    width: 50%;
+}
+.item_detail .container .img_iteme .big_img {
+    padding-bottom: 40px;
+    padding-right: 10px;
+
+}
+.item_detail .container .img_iteme .big_img img{
+   
+    width: 100%;
+    height: 100%;
+}
+.img_iteme .some_img {
+    width: 100%;
+}
+.img_iteme .some_img img{
+    cursor: pointer;
+    width: 50px;
+}
+.item_detail .details_iteme .name{
+    color: var( --main-Vcolor);
+}
+.item_detail .details_iteme .sarts{
+    padding: 10px;
+    color:rgba(255, 166, 0, 0.548);
+}
+.item_detail .details_iteme .price{
+    display: flex;
+    align-items: center;
+}
+.item_detail .details_iteme h5{
+    font-size: 18px;
+    padding: 4px 0px;
+}
+.item_detail .details_iteme h5 span{
+    padding-left: 10px;
+    color: var(--main-Vcolor);
+}
+.item_detail .details_iteme .description_iteme{
+    color: var(--main-p);
+    padding-bottom: 4px;
+  
+}
+.item_detail .details_iteme  h4{
+    color: var(--main-Vcolor);
+    padding: 4px 0px;
+}
+.item_detail .details_iteme button{
+    border-radius: 10px;
+    padding:10px 30px;
+    margin: 5px;
+}
+.item_detail .details_iteme  .icon_item{
+    display: flex;
+    text-align: center;
+    align-items: center;
+    padding-top: 10px; 
+}
+.item_detail .details_iteme  .icon_item i{
+    width: 40px;
+    height:40px;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+   border-radius: 100%;
+   margin-left: 10px;
+   font-size: 20px;
+   border-radius: 50%;
+   transition: var(--main-transition);
+   cursor: pointer;
+
+}
+.item_detail .details_iteme  .icon_item i:hover{
+   background-color: var(--main-Vcolor);
+   color: #fff;
+
+
+}
+/* Start resposive */
+@media(max-width:1000px){
+    .item_detail .container{
+    display: flex;
+    flex-direction: column;
+
+    }
+}
+@media(max-width:800px){
+    .item_detail .container{
+       
+    }
+    .item_detail{
+        padding-top: 160px;
+    }
+    .item_detail .details_iteme .name{
+        font-size: 16px;
+    }
+    .item_detail .details_iteme h5{
+        font-size: 13px;
+        
+    }
+}

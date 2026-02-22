@@ -1,0 +1,39 @@
+#contact{
+    padding-top: 120px;
+    width: 100%;
+    height:100vh;
+   display: flex;
+   justify-content: center;
+
+
+}
+#contact .container {
+    display: flex;
+    justify-content: center;
+
+
+}
+#contact .container form{
+    display: flex;
+    flex-direction: column;
+    width: 40%;
+    height:100%;
+    /* padding: 20px 0px; */
+ 
+}
+#contact .container form input,
+#contact .container form button {
+    border-radius: 10px;
+}
+#contact .container form label{
+    padding: 5px 0px;
+}
+#contact .container form textarea{
+    width:100%;
+    height: 200px;
+    margin: 10px 0px;
+    outline: none;
+    border: none;
+    border:2px solid var(--main-color-alt);
+    border-radius:10px;
+}

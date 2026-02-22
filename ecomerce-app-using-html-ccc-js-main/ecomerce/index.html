@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ecomerce</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="./css/style.css">
+
+
+</head>
+
+<body class="body">
+    <!-- star header -->
+    <header>
+        <div class="top_header">
+            <div class="container">
+                <div class="logo">
+                    <img src="./icone/logo-black.png">
+                </div>
+                <form action="" class="newLetter_form">
+                    <input class="searchCtegoru" type="search" placeholder="Serche the placeholder..">
+                    <button class="searchCtegoruBtn" type="submit">Subsrib</button>
+                </form>
+                <div class="cartHeart">
+                    <div class="cart_shop ">
+                        <i onclick="openCart()" class="fa-solid fa-cart-plus"></i>
+                        <span class="count_iteme">0</span>
+
+                    </div>
+                    <div class="heart">
+                        <a href="./html/heart.html">
+                            <i class="fa-solid fa-heart"></i>
+                            <span class="count_heart">0</span>
+                        </a>
+
+
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div id="bottom_header" class="bottom_header">
+            <div class="container">
+                <a class="OpenMenu" href="index.html#nav">
+                    <i id="OpenMenu" onclick="OpenMenu()" class="fa-solid fa-bars"></i>
+
+                </a>
+                <div id="nav" class="nav">
+                    <span onclick="CloseMenu()" class="closeMenu"><i class="fa-regular fa-circle-xmark"></i></span>
+                    <a href="index.html#">Home</a>
+                    <a href="/ecomerce/html/About.html">About</a>
+                    <!-- <a href="/ecomerce/html/product.html">Product</a> -->
+                    <a href="/ecomerce/html/services.html">Service</a>
+                    <a href="/ecomerce/html/contact.html">Contact</a>
+                </div>
+                <div class="login_And_register">
+                    <a href="login.html">
+                        <button class="login" type="submit"><i class="fa-solid fa-right-to-bracket"></i>Login</button>
+                    </a>
+                    <a href="sinUp.html">
+                        <button class="sinUp" type="submit"><i class="fa-solid fa-user"></i>Sin Up</button>
+
+                    </a>
+
+                </div>
+            </div>
+        </div>
+        </div>
+    </header>
+    <!-- End header -->
+    <!-- Start Shopp -->"تصميم احترافي جذاب لموقع تعريفي شخصي، يظهر واجهة موقع حديثة على شاشة كمبيوتر محمول، مع عناصر
+    تصميم نظيفة وعصرية، ألوان زاهية ومتناسقة، أيقونات التكنولوجيا والإبداع، تأثير ضوء ناعم لجذب الانتباه، أسلوب واقعي
+    ومفصل، مظهر احترافي يناسب خدمات الويب والتصميم، نص صغير على الصورة: 'Create a Profile Website'، تصميم جذاب بصيغة
+    4K."
+    <div class="carte ">
+        <div class="title">
+            <h2>Shopping </h2>
+            <span onclick="closeCart()">X</span>
+        </div>
+        <div class="cartContent">
+            <div class="dw">
+            </div>
+            <div class="btn">
+
+                <div class="totalPice">
+                    <span>Totale</span>
+
+                    <span class="totalPrice">
+                        0</span>
+                </div>
+                <a href="Cart.html">
+                    <buton>Check Out</buton>
+                </a>
+
+            </div>
+        </div>
+    </div>
+    <!-- End Shopp -->
+
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Discover the Latest <span>Smartphones</span></h1>
+                <p>Shop the best deals on top brands like Apple, Samsung, and more.</p>
+                <a href="#" class="cta-btn">Shop Now</a>
+            </div>
+            <div class="hero-slider">
+                <img src="/ecomerce/secondproduct/Image-28.jpg" class="active" alt="Phone 1">
+                <img src="/ecomerce/secondproduct/product 6.jpg" alt="Phone 2">
+                <img src="/ecomerce/secondproduct/22-1-270x338.jpg" alt="Phone 3">
+            </div>
+        </div>
+    </section>
+    <!-- Features Section -->
+    <section class="featerse">
+        <div class="container">
+            <div class="featerse_item">
+                <img src="/ecomerce/featerse/features1.png">
+                <div class="text">
+                    <h2>Free Shipping</h2>
+                    <p>On all orders over $50</p>
+                </div>
+            </div>
+            <div class="featerse_item">
+                <img src="/ecomerce/featerse/features2.png">
+                <div class="text">
+                    <h2>Customer Support</h2>
+                    <p>24/7 Dedicated Assistance</p>
+                </div>
+            </div>
+            <div class="featerse_item">
+                <img src="/ecomerce/featerse/features3.png">
+                <div class="text">
+                    <h2>Secure Payments</h2>
+                    <p>Safe & Fast Transactions</p>
+                </div>
+            </div>
+            <div class="featerse_item">
+                <img src="/ecomerce/featerse/features4.png">
+                <div class="text">
+                    <h2>Return Policy</h2>
+                    <p>30-Day Money Back Guarantee</p>
+                </div>
+            </div>
+            <div class="featerse_item">
+                <img src="/ecomerce/featerse/features5.png">
+                <div class="text">
+                    <h2>Gift Cards</h2>
+                    <p>Perfect Gift for Every Occasion</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!--End Featerse -->
+    <!-- Start Banner -->
+    <div class="banner">
+        <div class="container">
+            <div class="banner_img">
+                <div class="glasse_hover"></div>
+
+                <!-- <a href="#">  </a> -->
+                <img src="/ecomerce/secondproduct/banner 1.jpg">
+            </div>
+            <div class="banner_img">
+                <div class="glasse_hover"></div>
+                <!-- <a href="#">  </a> -->
+                <img src="/ecomerce/secondproduct/banner 2.jpg">
+
+            </div>
+            <div class="banner_img">
+                <div class="glasse_hover"></div>
+                <!-- <a href="#">  </a> -->
+                <img src="/ecomerce/secondproduct/banner 3.jpg">
+
+            </div>
+        </div>
+    </div>
+    <!-- End Banner -->
+    <!-- Start Praoduct -->
+    <div id="Product" class="slide-sale">
+        <div class="container">
+            <h2 class="main_title" id="Headset"><i class="fa-solid fa-tags"></i>Headset</h2>
+            <div id="slide_sale" class="mySwiper_slide mySwiper">
+                <div id="discountProduct" class="swiper-wrapper">
+                </div>
+                <div class="btn_swip swiper-button-next "></div>
+                <div class="btn_swip swiper-button-prev "></div>
+            </div>
+        </div>
+    </div>
+    <div class="banner_big">
+        <div class="container">
+            <div class="banner_img">
+                <div class="glasse_hover"></div>
+                <a href="#">
+                    <img src="/ecomerce/banner/banner-4.jpg">
+                </a>
+            </div>
+            <div class="banner_img">
+                <div class="glasse_hover"></div>
+                <a href="#">
+                    <img src="/ecomerce/banner/banner-5.jpg">
+                </a>
+            </div>
+        </div>
+    </div>
+    <div id="Product" class="slide-sale">
+        <div class="container">
+            <h2 id="Phone" class="main_title"><i class="fa-solid fa-tags"></i>Phone</h2>
+            <div class="slide_with_img">
+                <div id="seconseSlide" class="mySwiper_slide mySwiper">
+                    <div id="discountProductAndNotDiscountOne" class=" swiper-wrapper">
+
+                    </div>
+                    <div class="swiper-button-next btn_swip"></div>
+                    <div class="swiper-button-prev btn_swip"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="heroOne">
+        <div class="container">
+            <div class="heroImageOne">
+                <img src="/ecomerce/secondproduct/hero 2.jpg">
+
+
+            </div>
+        </div>
+    </div>
+    <div id="Product" class="slide-sale">
+        <div class="container">
+            <h2 class="main_title"><i class="fa-solid fa-tags"></i>all product</h2>
+            <div class="slide_with_img">
+                <div id="threeSlide" class="mySwiper_slide mySwiper">
+                    <div id="discountProductAndNotDiscountTwo" class="swiper-wrapper">
+
+                    </div>
+                    <div class="swiper-button-next btn_swip"></div>
+                    <div class="swiper-button-prev btn_swip"></div>
+                </div>
+                <!-- <div class="categ_img">
+                        <a><img src="/ecomerce/banner/banner-sm-2.jpg"></a>
+                    </div> -->
+            </div>
+        </div>
+    </div>
+    <div class="banner">
+        <div class="container">
+            <div class="banner_img">
+                <div class="glasse_hover"></div>
+                <a href="#"> </a>
+                <img src="/ecomerce/banner/banner-6.jpg">
+
+            </div>
+            <div class="banner_img">
+                <div class="glasse_hover"></div>
+                <a href="#"> </a>
+                <img src="/ecomerce/banner/banner-7.jpg">
+
+            </div>
+            <div class="banner_img">
+                <div class="glasse_hover"></div>
+                <a href="#"> </a>
+                <img src="/ecomerce/banner/banner-8.jpg">
+
+            </div>
+        </div>
+    </div>
+
+    <!-- Start footer -->
+    <footer>
+        <div class="container">
+
+            <div class="big_row">
+                <img class="logo_footer" src="/ecomerce/icone/logo-white.png" alt="">
+
+                <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Sequi, vero?</p>
+
+                <div class="icons_footer">
+                    <a href="#"><i class="fa-solid fa-phone"></i></a>
+                    <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                </div>
+            </div>
+
+            <div class="row">
+                <h4>Find It Fast</h4>
+
+                <div class="links">
+                    <a href="#"><i class="fa-solid fa-caret-right"></i> Laptops & Computers </a>
+                    <a href="#"><i class="fa-solid fa-caret-right"></i> Smart Phones & Tablets</a>
+                    <a href="#"><i class="fa-solid fa-caret-right"></i> TV & Audio</a>
+                    <a href="#"><i class="fa-solid fa-caret-right"></i> Appliances</a>
+                    <a href="#"><i class="fa-solid fa-caret-right"></i> Jewelry & Watches</a>
+                </div>
+            </div>
+
+
+            <div class="row">
+                <h4>Quick Links</h4>
+
+                <div class="links">
+                    <a href="#"><i class="fa-solid fa-caret-right"></i> Your Account </a>
+                    <a href="#"><i class="fa-solid fa-caret-right"></i> Returns & Exchanges</a>
+                    <a href="#"><i class="fa-solid fa-caret-right"></i> Shipping & Delivery</a>
+                    <a href="#"><i class="fa-solid fa-caret-right"></i> Estimated Delivery Time</a>
+                    <a href="#"><i class="fa-solid fa-caret-right"></i> Purchase Hisotry</a>
+                </div>
+            </div>
+
+
+            <div class="row">
+                <h4>Service us</h4>
+
+                <div class="links">
+                    <a href="#"><i class="fa-solid fa-caret-right"></i> Support Center</a>
+                    <a href="#"><i class="fa-solid fa-caret-right"></i> Term & Conditions</a>
+                    <a href="#"><i class="fa-solid fa-caret-right"></i> Privacy Policy</a>
+                    <a href="#"><i class="fa-solid fa-caret-right"></i> Help</a>
+                    <a href="#"><i class="fa-solid fa-caret-right"></i> FAQS</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="bottom_footer">
+            <div class="container">
+                <p>&copy; <span>Reda Store.</span> By sidi brahim.</p>
+
+                <div class="payment_img">
+                    <img src="/ecomerce/icone/payment-1.png" alt="">
+                    <img src="/ecomerce/icone/payment-2.png" alt="">
+                    <img src="/ecomerce/icone/payment-3.png" alt="">
+                    <img src="/ecomerce/icone/payment-4.png" alt="">
+                </div>
+            </div>
+        </div>
+    </footer>
+
+
+    <!-- End footer -->
+    <!-- Swiper JS -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="/ecomerce/js/slider.js"></script>
+
+    <script src="/ecomerce/js/item.js"></script>
+    <script src="/ecomerce/js/producrtIteme.js"></script>
+    <script src="/ecomerce/js/main.js"></script>
+    <!-- <script src="/ecomerce/js/langue.js"></script> -->
+
+
+    <!-- Initialize Swiper -->
+</body>
+
+</html>

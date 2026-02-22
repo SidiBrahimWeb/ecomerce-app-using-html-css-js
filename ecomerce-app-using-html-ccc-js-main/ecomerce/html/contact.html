@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ecomerce</title>
+    <link rel="stylesheet" href="/ecomerce/css/style.css">
+    <link rel="stylesheet" href="/ecomerce/css/contact.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+</head>
+<body>
+    <header>
+        <div class="top_header">
+            <div class="container">
+                <div class="logo">
+                    <img src="/ecomerce/icone/logo-black.png">
+                </div>
+                <form action="" class="newLetter_form">
+                    <input class="searchCtegoru" type="search" placeholder="Serche the placeholder..">
+                    <button class="searchCtegoruBtn" type="submit">Subsrib</button>
+                </form>
+                <div class="cartHeart">
+                    <div class="cart_shop ">
+                        <i onclick="openCart()" class="fa-solid fa-cart-plus"></i>
+                        <span class="count_iteme">0</span>
+
+                    </div>
+                    <div class="heart">
+                        <a href="/ecomerce/html/heart.html">
+                            <i class="fa-solid fa-heart"></i>
+                            <span class="count_heart">0</span>
+                        </a>
+
+
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div id="bottom_header" class="bottom_header">
+            <div class="container">
+                <a class="OpenMenu" href="index.html#nav">
+                    <i id="OpenMenu" onclick="OpenMenu()" class="fa-solid fa-bars"></i>
+
+                </a>
+                <div id="nav" class="nav">
+                    <span onclick="CloseMenu()" class="closeMenu"><i class="fa-regular fa-circle-xmark"></i></span>
+                    <a href="index.html#">Home</a>
+                    <a href="/ecomerce/html/About.html">About</a>
+                    <a href="/ecomerce/html/product.html">Product</a>
+                    <a href="/ecomerce/html/services.html">Service</a>
+                    <a href="/ecomerce/html/contact.html">Contact</a>
+                </div>
+                <div class="login_And_register">
+                    <a href="login.html">
+                        <button class="login" type="submit"><i class="fa-solid fa-right-to-bracket"></i>Login</button>
+                    </a>
+                    <a href="sinUp.html">
+                        <button class="sinUp" type="submit"><i class="fa-solid fa-user"></i>Sin Up</button>
+
+                    </a>
+                    <!-- <div class="lan">
+                        <select id="select">
+                            <i class="fa-solid fa-globe"></i>
+                            <option onclick="changeLanguage('arabic')">Ar</option>
+                            <option onclick="changeLanguage('english')">En</option>
+                            <option>Fr</option>
+                        </select> -->
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+  <!-- Start Shopp -->
+  <div class="carte ">
+    <div class="title">
+        <h2>Shopping </h2>
+        <span onclick="closeCart()">X</span>
+    </div>
+    <div class="cartContent">
+        <div class="dw">
+             <!-- <div class="content">
+               <img src="product/product-1.jpg"> 
+               <div class="des">
+                   <p style="font-size: 12px; color: #2196f3;">
+                       Lorem ipsum dolor sit amet
+                   </p>
+                   <i class="fa-solid fa-trash-can"></i>
+               </div>
+
+           </div>
+           <div class="plusitem">
+               <div class="pric">
+                   <span id="prix">111</span>
+               </div>
+               <div class="muinsItem">
+                   <div class="mines">
+                       <span onclick="curtMinesse()" id="mines">-</span>
+                   </div>
+                   <div>
+                       <span id="priceCart" >0</span>
+                   </div>
+                   <div class="plus">
+                       <span onclick="curtPlus()" id="plus" >+</span>
+                   </div>
+               </div>
+           </div>   -->
+       </div>
+       <div class="btn">
+           <span class="pricbtn">0</span>
+           <a href="Cart.html">
+               <buton>Check</buton>
+           </a>
+           <a>
+               <buton>By</buton>
+           </a>
+       </div>
+    </div>
+</div>
+<!-- End Shopp -->
+<section id="contact">
+   <div class="container">
+    <!-- <h2>اتصل بنا</h2> -->
+    <form>
+        <label for="name">الاسم:</label>
+        <input type="text" id="name" name="name" required>
+        <label for="email">البريد الإلكتروني:</label>
+        <input type="email" id="email" name="email" required>
+        <label for="message">الرسالة:</label>
+        <textarea id="message" name="message" required></textarea>
+        <button type="submit">إرسال</button>
+    </form>
+    <!-- <p>الهاتف: 123-456-7890</p>
+    <p>البريد الإلكتروني: info@example.com</p> -->
+   </div>
+</section>
+<div class="Updown">
+    <div class="container">
+        <button>Back to top</button>
+    </div>
+</div>
+<!-- Start footer -->
+<footer>
+    <div class="container">
+
+        <div class="big_row">
+            <img class="logo_footer" src="/ecomerce/icone/logo-white.png" alt="">
+
+            <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Sequi, vero?</p>
+
+            <div class="icons_footer">
+                <a href="#"><i class="fa-solid fa-phone"></i></a>
+                <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+            </div>
+        </div>
+
+        <div class="row">
+            <h4>Find It Fast</h4>
+
+            <div class="links">
+                <a href="#"><i class="fa-solid fa-caret-right"></i> Laptops & Computers </a>
+                <a href="#"><i class="fa-solid fa-caret-right"></i> Smart Phones & Tablets</a>
+                <a href="#"><i class="fa-solid fa-caret-right"></i> TV & Audio</a>
+                <a href="#"><i class="fa-solid fa-caret-right"></i> Appliances</a>
+                <a href="#"><i class="fa-solid fa-caret-right"></i> Jewelry & Watches</a>
+            </div>
+        </div>
+
+
+        <div class="row">
+            <h4>Quick Links</h4>
+
+            <div class="links">
+                <a href="#"><i class="fa-solid fa-caret-right"></i> Your Account </a>
+                <a href="#"><i class="fa-solid fa-caret-right"></i> Returns & Exchanges</a>
+                <a href="#"><i class="fa-solid fa-caret-right"></i> Shipping & Delivery</a>
+                <a href="#"><i class="fa-solid fa-caret-right"></i> Estimated Delivery Time</a>
+                <a href="#"><i class="fa-solid fa-caret-right"></i> Purchase Hisotry</a>
+            </div>
+        </div>
+
+
+        <div class="row">
+            <h4>Service us</h4>
+
+            <div class="links">
+                <a href="#"><i class="fa-solid fa-caret-right"></i> Support Center</a>
+                <a href="#"><i class="fa-solid fa-caret-right"></i> Term & Conditions</a>
+                <a href="#"><i class="fa-solid fa-caret-right"></i> Privacy Policy</a>
+                <a href="#"><i class="fa-solid fa-caret-right"></i> Help</a>
+                <a href="#"><i class="fa-solid fa-caret-right"></i> FAQS</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="bottom_footer">
+        <div class="container">
+            <p>&copy; <span>Reda Store.</span> By sidi brahim.</p>
+
+            <div class="payment_img">
+                <img src="/ecomerce/icone/payment-1.png" alt="">
+                <img src="/ecomerce/icone/payment-2.png" alt="">
+                <img src="/ecomerce/icone/payment-3.png" alt="">
+                <img src="/ecomerce/icone/payment-4.png" alt="">
+            </div>
+        </div>
+    </div>
+</footer>
+<!-- End footer -->
+<!-- Swiper JS -->
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+<script src="/ecomerce/js/item.js"></script>
+<script src="/ecomerce/js/slider.js"></script>
+<script src="/ecomerce/js/main.js"></script>
+<script src="/ecomerce/js/langue.js"></script>
+
+
+<!-- Initialize Swiper -->
+</body>
+
+</html>
